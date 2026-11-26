@@ -1,0 +1,18 @@
+# Compiled Java files
+*.class
+WEB-INF/classes/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
