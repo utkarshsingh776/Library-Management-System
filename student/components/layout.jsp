@@ -112,7 +112,6 @@
             border-color: black;
         }
 
-
         .profile-container {
             position: relative;
             margin-left: auto;

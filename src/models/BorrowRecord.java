@@ -19,7 +19,6 @@ public class BorrowRecord {
     private String dueDate;
     private String returnedAt;
 
-
     public BorrowRecord(
             int requestId,
             int userId,
@@ -49,7 +48,6 @@ public class BorrowRecord {
         this.returnedAt = returnedAt;
         this.status = status;
     }
-
 
     public int getRequestId() {
         return requestId;

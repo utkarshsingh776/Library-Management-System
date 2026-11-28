@@ -136,6 +136,7 @@ public class BorrowDAO {
                     }
                 }
 
+
                 try (PreparedStatement stmt = conn.prepareStatement(updateSql)) {
 
                     stmt.setInt(1, requestId);
@@ -167,7 +168,6 @@ public class BorrowDAO {
             return false;
         }
     }
-
     public boolean rejectRequest(int requestId) {
 
         String sql = """
@@ -194,7 +194,6 @@ public class BorrowDAO {
             return false;
         }
     }
-
     public List<BorrowRecord> getIssuedBooks() {
 
         List<BorrowRecord> issuedBooks = new ArrayList<>();
@@ -259,7 +258,6 @@ public class BorrowDAO {
 
         return issuedBooks;
     }
-
     public boolean returnBook(int requestId) {
 
         String sql = """
@@ -288,7 +286,6 @@ public class BorrowDAO {
             return false;
         }
     }
-
     public boolean requestBorrow(int userId, int bookId) {
 
         String sql = """
@@ -357,7 +354,6 @@ public class BorrowDAO {
 
         return requestedBookIds;
     }
-    
     public List<BorrowRecord> getStudentBorrowRecords(int userId) {
 
         List<BorrowRecord> records = new ArrayList<>();

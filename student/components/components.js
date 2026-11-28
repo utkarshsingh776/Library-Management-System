@@ -1,4 +1,3 @@
-// Save and unsave books
 document.addEventListener("click", async function (event) {
 
     const button = event.target.closest(".save-button");

@@ -1,3 +1,4 @@
+
 .borrow-request-item {
     display: grid;
     grid-template-columns: 90px minmax(220px, 1.5fr) minmax(180px, 1fr) auto;
@@ -445,6 +446,7 @@
 .book-table th:nth-child(5) { width: 9%; }
 .book-table th:nth-child(6) { width: 9%; }
 .book-table th:nth-child(7) { width: 10%; }
+
 .book-table th {
     padding: 18px 14px;
     background: #fafafa;

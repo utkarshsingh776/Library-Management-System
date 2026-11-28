@@ -53,6 +53,7 @@ public class SavedBooksServlet extends HttpServlet {
             "/student/pages/saved-books-content.jsp"
         );
 
-        request.getRequestDispatcher("/student/dashboard.jsp").forward(request, response);
+        request.getRequestDispatcher("/student/dashboard.jsp")
+                .forward(request, response);
     }
 }

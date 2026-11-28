@@ -58,8 +58,6 @@ public class SavedBookDAO {
             return false;
         }
     }
-
-
     public boolean saveBook(int userId, int bookId) {
 
         String sql = """
@@ -81,7 +79,6 @@ public class SavedBookDAO {
             return false;
         }
     }
-
 
     public boolean removeSavedBook(int userId, int bookId) {
 

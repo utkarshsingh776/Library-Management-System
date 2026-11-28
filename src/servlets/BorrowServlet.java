@@ -22,7 +22,6 @@ public class BorrowServlet extends HttpServlet {
         borrowDAO = new BorrowDAO();
     }
 
-
     @Override
     protected void doGet(HttpServletRequest request,
                         HttpServletResponse response)
@@ -49,8 +48,7 @@ public class BorrowServlet extends HttpServlet {
             "/librarian/borrow-requests.jsp"
         ).forward(request, response);
     }
-
-
+    
     @Override
     protected void doPost(HttpServletRequest request,
                           HttpServletResponse response)

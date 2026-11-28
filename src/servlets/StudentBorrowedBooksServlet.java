@@ -48,6 +48,7 @@ public class StudentBorrowedBooksServlet extends HttpServlet {
             "/student/pages/borrowed-books-content.jsp"
         );
 
-        request.getRequestDispatcher("/student/dashboard.jsp").forward(request, response);
+        request.getRequestDispatcher("/student/dashboard.jsp")
+                .forward(request, response);
     }
 }

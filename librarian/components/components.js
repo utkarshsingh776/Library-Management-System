@@ -147,7 +147,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     form.addEventListener("submit", function (event) {
-        
+
         if (bookAction.value === "add" && !coverInput.files.length) {
 
             event.preventDefault();
@@ -156,7 +156,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
             return;
         }
-
     });
 
 });

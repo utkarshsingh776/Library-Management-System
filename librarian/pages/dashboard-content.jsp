@@ -13,26 +13,24 @@
 
             <div class="stat-item">
                 <span class="stat-label">Total Books</span>
-                <h2 class="stat-number">450</h2>
+                <h2 class="stat-number">${totalBooks}</h2>
             </div>
 
             <div class="stat-item">
                 <span class="stat-label">Available Books</span>
-                <h2 class="stat-number">320</h2>
+                <h2 class="stat-number">${availableBooks}</h2>
             </div>
 
             <div class="stat-item">
                 <span class="stat-label">Issued Books</span>
-                <h2 class="stat-number">110</h2>
+                <h2 class="stat-number">${issuedBooks}</h2>
             </div>
 
             <div class="stat-item">
                 <span class="stat-label">Pending Requests</span>
-                <h2 class="stat-number">20</h2>
+                <h2 class="stat-number">${pendingRequests}</h2>
             </div>
 
         </div>
 
     </section>
-
-</div>

@@ -6,7 +6,6 @@
             <h2>Book Details</h2>
         </div>
 
-
         <form
             id="bookForm"
             class="book-form"

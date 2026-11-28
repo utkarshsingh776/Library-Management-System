@@ -126,23 +126,30 @@
                     %>
 
                     <tr>
+
                         <td><%= bookCode %></td>
+
                         <td>
+
                             <div class="inventory-book">
+
                                 <img
                                     src="<%= escapeHtml(cover) %>"
                                     alt="Book Cover"
                                 >
+
                                 <span>
                                     <%= escapeHtml(book.getTitle()) %>
                                 </span>
+
                             </div>
+
                         </td>
 
                         <td class="book-author-cell">
                             <%= escapeHtml(book.getAuthor()) %>
                         </td>
-
+                            
                         <td>
                             <%= escapeHtml(book.getCategoryName()) %>
                         </td>

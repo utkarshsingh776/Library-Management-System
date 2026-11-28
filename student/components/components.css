@@ -147,7 +147,6 @@
     cursor: not-allowed;
 }
 
-
 .category-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
@@ -223,6 +222,7 @@
 .category-card:hover .category-image img {
     transform: scale(1.05);
 }
+
 .borrowed-books-container {
     background: #fff;
     border: 1px solid #e5e5e5;
@@ -256,7 +256,6 @@
     object-fit: cover;
     display: block;
 }
-
 
 .borrowed-book-info {
     min-width: 0;

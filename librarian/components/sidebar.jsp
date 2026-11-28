@@ -1,6 +1,5 @@
 <nav class="sidebar-nav">
-    <!--Main navigation-->
-    <a href="dashboard.jsp" class="nav-link ${requestScope.activePage == 'dashboard' ? 'active' : ''}">
+    <a href="<%= request.getContextPath() %>/librarian/dashboard" class="nav-link ${requestScope.activePage == 'dashboard' ? 'active' : ''}">
         <svg xmlns="http://www.w3.org/2000/svg"
             width="20"
             height="20"

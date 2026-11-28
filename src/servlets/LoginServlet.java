@@ -66,7 +66,7 @@ session.setAttribute("email", user.getEmail());
             response.sendRedirect("student/dashboard");
         }
         if(user.getRole().equals("librarian")) {
-            response.sendRedirect("librarian/dashboard.jsp");
+            response.sendRedirect("librarian/dashboard");
         }
 
     }
